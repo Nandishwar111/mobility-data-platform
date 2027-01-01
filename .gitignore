@@ -1,0 +1,10 @@
+.env
+target/
+.metadata/
+.settings/
+.classpath
+.project
+.venv/
+__pycache__/
+data/
+*.log
